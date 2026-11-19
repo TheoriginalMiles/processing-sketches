@@ -6,3 +6,6 @@ strokeWeight(6);
 ellipse(100,60,40,40);
 ellipse(40,100,40,40);
 ellipse(160,100,40,40);
+noStroke();
+fill(85,198,48);
+rect(0,140,200,20);
