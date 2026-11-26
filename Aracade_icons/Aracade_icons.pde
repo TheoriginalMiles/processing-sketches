@@ -27,9 +27,9 @@ triangle(265,150,275,135,289,150);
 triangle(289,150,300,135,313,150);
 triangle(313,150,325,135,337,150);
 // Power-up (bottom-left quarter)
-fill(255,0,0);
-ellipse(70, 300, 120, 120);
-ellipse(100,300,120,120);
-fill(0);
-triangle(100,270,120,230,80,230);
+fill(255, 0, 0);
+  ellipse(80, 270, 50, 50);
+  ellipse(120, 270, 50, 50);
+  triangle(56, 278, 144, 278, 100, 340);
+  // why is the heart so hard to make
 // My icon (bottom-right quarter)
