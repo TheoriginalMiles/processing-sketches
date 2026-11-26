@@ -33,3 +33,21 @@ fill(255, 0, 0);
   triangle(56, 278, 144, 278, 100, 340);
   // why is the heart so hard to make
 // My icon (bottom-right quarter)
+stroke(0);
+strokeWeight(2);
+fill(0,205,0);
+ellipse(300,300,100,100);
+fill(255);
+ellipse(280,280,20,20);
+ellipse(320,280,20,20);
+fill(227,165,179);
+noStroke();
+triangle(300,290,290,310,310,310);
+ellipse(300,335,20,20);
+fill(0,205,0);
+rect(290,315,20,20);
+// drool
+fill(5,182,250); 
+triangle(315,360,305,360,300,335);
+ellipse(310,360,15,15);
+save("arcade_icons.png");
